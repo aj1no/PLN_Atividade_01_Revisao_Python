@@ -51,9 +51,9 @@ O notebook [`01_Revisão_Python.ipynb`](01_Revis%C3%A3o_Python.ipynb) está divi
 
 Em conformidade com a transparência requerida na disciplina:
 
-* **IDE / Ambiente:** Google Colab & Antigravity IDE — ambiente de execução, desenvolvimento, edição e execução dos testes do notebook.
-* **Modelo LLM de Apoio:** Gemini 3.6 (High) — auxílio na depuração de erros, otimização sintática, refatoração de código e consultas sobre PyTorch.
-* **CLI:** Codex 5.6 Sol (Low) via Terminal — consultas rápidas de sintaxe e referência de APIs.
+* **IDE / Ambiente:** Antigravity IDE
+* **Modelo LLM de Apoio:** Gemini 3.6 (High) — auxílio na depuração de bugs, otimização sintática e consulta a documentações.
+* **CLI:** Codex 5.6 Sol (Low) via Terminal — consultas rápidas de sintaxe e referência rápida de APIs.
 * **Integração:** GitHub MCP Server — automação e versionamento dos commits diretamente no repositório.
 
 ---
